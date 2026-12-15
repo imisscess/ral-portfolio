@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WORK ARCHIVE // SYS.DESIGN</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-cyber-dark text-white cyber-grid-bg scanlines min-h-screen flex flex-col">
+
+  <!-- Navigation Bar -->
+  <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-cyber-darker/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" id="logo-link" class="flex items-center gap-2 group">
+        <iconify-icon icon="ph:hexagon-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
+        <span class="font-display font-bold text-xl tracking-widest uppercase">
+          Sys<span class="text-cyber-neonRed">.</span>Design
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm uppercase tracking-widest font-medium">
+        <a href="work.html" id="nav-work" class="text-cyber-neonRed relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-[2px] after:bg-cyber-neonRed">Work</a>
+        <a href="project.html" id="nav-case" class="hover:text-cyber-neonOrange transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-cyber-neonOrange hover:after:w-full after:transition-all after:duration-300">Case Study</a>
+        <a href="about.html" id="nav-about" class="hover:text-cyber-neonCyan transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-cyber-neonCyan hover:after:w-full after:transition-all after:duration-300">About</a>
+        <a href="contact.html" id="nav-contact" class="px-6 py-2 border border-cyber-neonRed text-cyber-neonRed hover:bg-cyber-neonRed hover:text-white transition-all duration-300 rounded-sm relative overflow-hidden group">
+          <span class="relative z-10">Initialize</span>
+          <div class="absolute inset-0 bg-cyber-neonRed transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-0"></div>
+        </a>
+      </div>
+
+      <button id="mobile-menu-toggle" aria-expanded="false" aria-label="Toggle Menu" class="md:hidden w-10 h-10 border border-white/10 flex items-center justify-center text-white hover:border-cyber-neonRed transition-colors">
+        <iconify-icon icon="ph:list-bold" class="text-xl"></iconify-icon>
+      </button>
+    </div>
+
+    <div id="mobile-menu-drawer" class="hidden md:hidden border-t border-white/10 bg-cyber-darker/95 backdrop-blur-lg px-6 py-6 space-y-4 text-sm uppercase tracking-widest font-medium">
+      <a href="index.html" class="block text-gray-300 hover:text-cyber-neonRed">01 // Home</a>
+      <a href="work.html" class="block text-cyber-neonRed">02 // Work Archive</a>
+      <a href="project.html" class="block text-gray-300 hover:text-cyber-neonOrange">03 // Case Studies</a>
+      <a href="about.html" class="block text-gray-300 hover:text-cyber-neonCyan">04 // About Operator</a>
+      <a href="contact.html" class="block text-cyber-neonRed pt-2 border-t border-white/10">05 // Initialize Comms</a>
+    </div>
+  </nav>
+
+  <main class="flex-1 pt-28 pb-24">
+    <!-- Archive Header + HUD Counter -->
+    <section class="max-w-7xl mx-auto px-6 mb-14">
+      <div class="border-b border-white/10 pb-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan mb-3">// Index 02 — Deployment Log</p>
+          <h1 class="font-display font-extrabold text-5xl md:text-7xl uppercase tracking-tight">
+            Work <span class="text-cyber-neonRed">Archive</span>
+          </h1>
+        </div>
+
+        <div class="flex items-center gap-6 bg-cyber-gray border border-white/10 px-6 py-4">
+          <div>
+            <div class="font-mono text-[10px] uppercase tracking-widest text-gray-500">Active Nodes</div>
+            <div id="archive-count" class="font-display font-bold text-3xl text-cyber-neonCyan">06</div>
+          </div>
+          <div class="h-10 w-[1px] bg-white/10"></div>
+          <div class="font-mono text-xs text-gray-400">
+            2023 — 2026<br>
+            <span class="text-cyber-neonRed">VERIFIED BUILDS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="flex flex-wrap items-center gap-3 pt-8">
+        <span class="font-mono text-xs uppercase tracking-widest text-gray-500 mr-2">Filter:</span>
+        <button data-filter="all" class="px-4 py-2 border border-cyber-neonRed bg-cyber-neonRed/15 text-white font-mono text-xs uppercase tracking-widest transition-all">All [06]</button>
+        <button data-filter="ux" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase tracking-widest transition-all">UX / Systems</button>
+        <button data-filter="dev" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase tracking-widest transition-all">Full-Stack</button>
+        <button data-filter="webgl" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase tracking-widest transition-all">3D / WebGL</button>
+        <button data-filter="security" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase tracking-widest transition-all">Zero-Trust</button>
+      </div>
+    </section>
+
+    <!-- Asymmetric Bento + Grid Showcase -->
+    <section class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1 (Featured Span 2 on LG) -->
+        <a href="project.html?id=neural" data-category="ux,dev" class="lg:col-span-2 group block relative" data-reveal>
+          <div class="absolute -inset-2 bg-gradient-to-r from-cyber-neonRed/0 via-cyber-neonRed/10 to-cyber-neonRed/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-xl"></div>
+          <div class="relative bg-cyber-gray border border-white/5 p-5 h-full transition-all duration-300 group-hover:border-cyber-neonRed/50">
+            <div class="relative aspect-video overflow-hidden mb-6 bg-black">
+              <div class="absolute inset-0 bg-cyber-neonRed/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
+              <img src="assets/images/proj-neural.svg" alt="Neural OS" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+              <div class="absolute top-4 right-4 z-20 flex gap-2">
+                <span class="px-2 py-1 bg-black/80 backdrop-blur-sm border border-white/20 text-[10px] font-mono text-white">UX</span>
+                <span class="px-2 py-1 bg-black/80 backdrop-blur-sm border border-white/20 text-[10px] font-mono text-white">DEV</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start gap-4">
+              <div>
+                <span class="font-mono text-[10px] text-cyber-neonRed uppercase tracking-widest">01 // Flagship Case Study</span>
+                <h3 class="font-display font-bold text-2xl md:text-3xl uppercase tracking-wider mt-1 mb-2 group-hover:text-cyber-neonRed transition-colors">Neural OS v4</h3>
+                <p class="text-sm text-gray-400 font-light max-w-xl">Autonomous robotics command interface with sub-5ms telemetry streaming and modular HUD widgets.</p>
+              </div>
+              <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonRed group-hover:border-cyber-neonRed transition-all shrink-0">
+                <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="project.html?id=aether" data-category="webgl,ux" class="group block relative" data-reveal>
+          <div class="relative bg-cyber-gray border border-white/5 p-5 h-full transition-all duration-300 group-hover:border-cyber-neonOrange/50">
+            <div class="relative aspect-video overflow-hidden mb-6 bg-black">
+              <div class="absolute inset-0 bg-cyber-neonOrange/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
+              <img src="assets/images/proj-aether.svg" alt="Aether 3D Engine" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+              <div class="absolute top-4 right-4 z-20 flex gap-2">
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">WEBGL</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start gap-4">
+              <div>
+                <span class="font-mono text-[10px] text-cyber-neonOrange uppercase tracking-widest">02 // Spatial</span>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mt-1 mb-2 group-hover:text-cyber-neonOrange transition-colors">Aether 3D</h3>
+                <p class="text-sm text-gray-400 font-light">Browser-native shader pipeline for interactive product twins.</p>
+              </div>
+              <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonOrange group-hover:border-cyber-neonOrange transition-all shrink-0">
+                <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="project.html?id=kinetic" data-category="ux,dev" class="group block relative" data-reveal>
+          <div class="relative bg-cyber-gray border border-white/5 p-5 h-full transition-all duration-300 group-hover:border-cyber-neonCyan/50">
+            <div class="relative aspect-video overflow-hidden mb-6 bg-black">
+              <div class="absolute inset-0 bg-cyber-neonCyan/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
+              <img src="assets/images/proj-kinetic.svg" alt="Kinetic Grid" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+              <div class="absolute top-4 right-4 z-20 flex gap-2">
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">DEV</span>
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">UX</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start gap-4">
+              <div>
+                <span class="font-mono text-[10px] text-cyber-neonCyan uppercase tracking-widest">03 // Fintech</span>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mt-1 mb-2 group-hover:text-cyber-neonCyan transition-colors">Kinetic Grid</h3>
+                <p class="text-sm text-gray-400 font-light">High-frequency orderbook UI with keyboard-first execution macros.</p>
+              </div>
+              <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonCyan group-hover:text-black group-hover:border-cyber-neonCyan transition-all shrink-0">
+                <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a href="project.html?id=cipher" data-category="security,dev" class="group block relative" data-reveal>
+          <div class="relative bg-cyber-gray border border-white/5 p-5 h-full transition-all duration-300 group-hover:border-cyber-neonRed/50">
+            <div class="relative aspect-video overflow-hidden mb-6 bg-black">
+              <div class="absolute inset-0 bg-cyber-neonRed/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
+              <img src="assets/images/proj-cipher.svg" alt="Cipher Vault" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+              <div class="absolute top-4 right-4 z-20 flex gap-2">
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">SEC</span>
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">DEV</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start gap-4">
+              <div>
+                <span class="font-mono text-[10px] text-cyber-neonRed uppercase tracking-widest">04 // Security</span>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mt-1 mb-2 group-hover:text-cyber-neonRed transition-colors">Cipher Vault</h3>
+                <p class="text-sm text-gray-400 font-light">Zero-knowledge key management console with hardware enclave sync.</p>
+              </div>
+              <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonRed group-hover:border-cyber-neonRed transition-all shrink-0">
+                <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 5 -->
+        <a href="project.html?id=aether" data-category="webgl,dev" class="group block relative" data-reveal>
+          <div class="relative bg-cyber-gray border border-white/5 p-5 h-full transition-all duration-300 group-hover:border-cyber-neonCyan/50">
+            <div class="relative aspect-video overflow-hidden mb-6 bg-black">
+              <div class="absolute inset-0 bg-cyber-neonCyan/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
+              <img src="assets/images/proj-aether.svg" alt="Pulse Synth" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+              <div class="absolute top-4 right-4 z-20 flex gap-2">
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">AUDIO</span>
+                <span class="px-2 py-1 bg-black/80 border border-white/20 text-[10px] font-mono text-white">WEBGL</span>
+              </div>
+            </div>
+            <div class="flex justify-between items-start gap-4">
+              <div>
+                <span class="font-mono text-[10px] text-cyber-neonCyan uppercase tracking-widest">05 // Generative</span>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mt-1 mb-2 group-hover:text-cyber-neonCyan transition-colors">Pulse Synth</h3>
+                <p class="text-sm text-gray-400 font-light">WebAudio + GLSL reactive synthesizer reacting to live MIDI streams.</p>
+              </div>
+              <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonCyan group-hover:text-black group-hover:border-cyber-neonCyan transition-all shrink-0">
+                <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 6 (Compact Matrix Card) -->
+        <a href="project.html?id=cipher" data-category="ux,security" class="lg:col-span-3 group block relative" data-reveal>
+          <div class="relative bg-cyber-gray border border-white/5 p-6 md:p-8 transition-all duration-300 group-hover:border-cyber-neonOrange/50 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="space-y-2">
+              <span class="font-mono text-xs uppercase tracking-widest text-cyber-neonOrange">06 // Design System Architecture</span>
+              <h3 class="font-display font-bold text-3xl uppercase tracking-wider group-hover:text-cyber-neonOrange transition-colors">MonoGrid Token Engine</h3>
+              <p class="text-sm text-gray-400 max-w-2xl">Multi-brand Figma-to-CSS token compiler powering 40+ dark-mode enterprise surfaces with automated WCAG contrast verification.</p>
+            </div>
+            <div class="flex items-center gap-4 shrink-0">
+              <span class="px-3 py-1 border border-white/10 font-mono text-xs text-gray-300">TOKENS</span>
+              <span class="px-3 py-1 border border-white/10 font-mono text-xs text-gray-300">CLI</span>
+              <div class="w-12 h-12 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonOrange group-hover:border-cyber-neonOrange transition-all">
+                <iconify-icon icon="ph:arrow-up-right" class="text-2xl"></iconify-icon>
+              </div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-white/10 bg-cyber-darker pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+        <div>
+          <h2 class="font-display font-bold text-4xl md:text-6xl uppercase tracking-tighter mb-6">
+            Initiate<br>
+            <span class="text-cyber-neonRed">Comms</span>
+          </h2>
+          <p class="text-gray-400 max-w-sm mb-8">
+            Ready to compile the next big idea. Open for collaborations and freelance opportunities.
+          </p>
+          <a href="mailto:hello@sys.design" class="inline-flex items-center gap-4 text-xl font-display uppercase tracking-widest group">
+            hello@sys.design
+            <span class="w-8 h-[2px] bg-cyber-neonRed group-hover:w-16 transition-all duration-300"></span>
+          </a>
+        </div>
+        <div class="flex flex-col md:items-end justify-center gap-6 font-mono text-sm text-gray-500">
+          <div class="flex gap-6 uppercase">
+            <a href="index.html" class="hover:text-cyber-neonCyan transition-colors">[ Home ]</a>
+            <a href="about.html" class="hover:text-cyber-neonCyan transition-colors">[ Dossier ]</a>
+            <a href="contact.html" class="hover:text-cyber-neonCyan transition-colors">[ Terminal ]</a>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+            System Status: Optimal
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-gray-600">
+        <p>&copy; 2026 SYS.DESIGN // ALL RIGHTS RESERVED.</p>
+        <p>RENDERED IN SECTOR 4</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

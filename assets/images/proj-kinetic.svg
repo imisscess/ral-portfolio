@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#06080B"/>
+  <defs>
+    <radialGradient id="g2" cx="65%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#00F3FF" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#FF3333" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g2)"/>
+  <rect x="90" y="75" width="620" height="300" rx="4" stroke="rgba(255,255,255,0.14)" fill="rgba(17,17,17,0.82)"/>
+  <line x1="90" y1="120" x2="710" y2="120" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="118" cy="98" r="5" fill="#FF3333"/>
+  <circle cx="138" cy="98" r="5" fill="#FF6B00"/>
+  <circle cx="158" cy="98" r="5" fill="#00F3FF"/>
+  <path d="M135 315C195 315 215 210 285 210C355 210 385 275 450 275C515 275 545 155 665 155" stroke="#00F3FF" stroke-width="3"/>
+  <path d="M135 315C195 315 215 255 285 255C355 255 385 295 450 295C515 295 545 220 665 220" stroke="#FF3333" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="520" y="140" width="150" height="64" fill="rgba(0,243,255,0.08)" stroke="#00F3FF" stroke-opacity="0.5"/>
+  <text x="536" y="168" fill="#FFFFFF" font-family="monospace" font-size="13">THROUGHPUT</text>
+  <text x="536" y="190" fill="#00F3FF" font-family="monospace" font-size="18" font-weight="bold">99.98%</text>
+  <text x="36" y="46" fill="#FF6B00" font-family="monospace" font-size="14" letter-spacing="3">KINETIC_GRID // FINTECH</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#070709"/>
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FF3333" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#FF6B00" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="l1" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF3333"/>
+      <stop offset="100%" stop-color="#00F3FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <circle cx="400" cy="225" r="145" stroke="#FF3333" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <circle cx="400" cy="225" r="105" stroke="#00F3FF" stroke-width="1.5" stroke-opacity="0.7"/>
+  <polygon points="400,105 504,165 504,285 400,345 296,285 296,165" stroke="url(#l1)" stroke-width="2" fill="rgba(255,51,51,0.06)"/>
+  <path d="M250 225H340L370 185L415 265L445 225H550" stroke="#00F3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="46" fill="#00F3FF" font-family="monospace" font-size="14" letter-spacing="3">NEURAL_OS // V4.2</text>
+  <text x="36" y="418" fill="#A0A0A0" font-family="monospace" font-size="12" letter-spacing="2">LATENCY: 4.2MS // TELEMETRY ACTIVE</text>
+</svg>

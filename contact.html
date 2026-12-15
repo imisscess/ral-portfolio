@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INITIALIZE COMMS // SYS.DESIGN</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-cyber-dark text-white cyber-grid-bg scanlines min-h-screen flex flex-col">
+
+  <!-- Navigation Bar -->
+  <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-cyber-darker/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" id="logo-link" class="flex items-center gap-2 group">
+        <iconify-icon icon="ph:hexagon-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
+        <span class="font-display font-bold text-xl tracking-widest uppercase">
+          Sys<span class="text-cyber-neonRed">.</span>Design
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm uppercase tracking-widest font-medium">
+        <a href="work.html" id="nav-work" class="hover:text-cyber-neonRed transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-cyber-neonRed hover:after:w-full after:transition-all after:duration-300">Work</a>
+        <a href="project.html" id="nav-case" class="hover:text-cyber-neonOrange transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-cyber-neonOrange hover:after:w-full after:transition-all after:duration-300">Case Study</a>
+        <a href="about.html" id="nav-about" class="hover:text-cyber-neonCyan transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-cyber-neonCyan hover:after:w-full after:transition-all after:duration-300">About</a>
+        <a href="contact.html" id="nav-contact" class="px-6 py-2 border border-cyber-neonRed bg-cyber-neonRed text-white transition-all duration-300 rounded-sm">
+          <span>Initialize</span>
+        </a>
+      </div>
+
+      <button id="mobile-menu-toggle" aria-expanded="false" aria-label="Toggle Menu" class="md:hidden w-10 h-10 border border-white/10 flex items-center justify-center text-white hover:border-cyber-neonRed transition-colors">
+        <iconify-icon icon="ph:list-bold" class="text-xl"></iconify-icon>
+      </button>
+    </div>
+
+    <div id="mobile-menu-drawer" class="hidden md:hidden border-t border-white/10 bg-cyber-darker/95 backdrop-blur-lg px-6 py-6 space-y-4 text-sm uppercase tracking-widest font-medium">
+      <a href="index.html" class="block text-gray-300 hover:text-cyber-neonRed">01 // Home</a>
+      <a href="work.html" class="block text-gray-300 hover:text-cyber-neonRed">02 // Work Archive</a>
+      <a href="project.html" class="block text-gray-300 hover:text-cyber-neonOrange">03 // Case Studies</a>
+      <a href="about.html" class="block text-gray-300 hover:text-cyber-neonCyan">04 // About Operator</a>
+      <a href="contact.html" class="block text-cyber-neonRed pt-2 border-t border-white/10">05 // Initialize Comms</a>
+    </div>
+  </nav>
+
+  <main class="flex-1 pt-28 pb-24">
+    <section class="max-w-7xl mx-auto px-6">
+      <div class="mb-12">
+        <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed mb-3">// Index 05 — Direct Uplink</p>
+        <h1 class="font-display font-extrabold text-5xl md:text-7xl uppercase tracking-tight">
+          Initialize <span class="text-cyber-neonRed">Comms</span>
+        </h1>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <!-- Left: Transmission Terminal Form -->
+        <div class="lg:col-span-7 bg-cyber-gray border border-white/10 p-6 md:p-10">
+          <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-8 font-mono text-xs text-gray-400">
+            <span>TERMINAL // TX_CHANNEL_01</span>
+            <span class="flex items-center gap-2 text-cyber-neonCyan">
+              <span class="w-2 h-2 rounded-full bg-cyber-neonCyan animate-pulse"></span>
+              ENCRYPTED
+            </span>
+          </div>
+
+          <form id="comms-form" class="space-y-6" novalidate>
+            <input type="hidden" id="comms-scope" value="Design System">
+
+            <div>
+              <label class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-3">01 // Select Mission Scope</label>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-scope-pill="Design System" class="px-4 py-2 border border-cyber-neonCyan text-cyber-neonCyan bg-cyber-neonCyan/10 font-mono text-xs uppercase transition-all">Design System</button>
+                <button type="button" data-scope-pill="Web App / UI" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">Web App / UI</button>
+                <button type="button" data-scope-pill="WebGL / Motion" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">WebGL / Motion</button>
+                <button type="button" data-scope-pill="Advisory" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">Advisory</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="comms-name" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">02 // Callsign / Name</label>
+                <input id="comms-name" type="text" required placeholder="Alex Mercer" class="w-full bg-cyber-darker border border-white/10 px-4 py-3 text-white font-body focus:outline-none focus:border-cyber-neonCyan transition-colors">
+              </div>
+              <div>
+                <label for="comms-email" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">03 // Return Frequency (Email)</label>
+                <input id="comms-email" type="email" required placeholder="alex@company.io" class="w-full bg-cyber-darker border border-white/10 px-4 py-3 text-white font-body focus:outline-none focus:border-cyber-neonCyan transition-colors">
+              </div>
+            </div>
+
+            <div>
+              <label for="comms-message" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">04 // Mission Payload</label>
+              <textarea id="comms-message" rows="5" required placeholder="Describe timeline, goals, and technical constraints..." class="w-full bg-cyber-darker border border-white/10 px-4 py-3 text-white font-body focus:outline-none focus:border-cyber-neonCyan transition-colors"></textarea>
+            </div>
+
+            <div id="comms-status" class="hidden"></div>
+
+            <button id="comms-submit" type="submit" class="group relative px-8 py-4 bg-transparent overflow-hidden w-full sm:w-auto">
+              <div class="absolute inset-0 w-full h-full border-2 border-white/20 group-hover:border-cyber-neonRed transition-colors duration-300"></div>
+              <div class="absolute inset-0 w-0 h-full bg-cyber-neonRed group-hover:w-full transition-all duration-500 ease-out"></div>
+              <span class="relative flex items-center justify-center gap-2 font-display uppercase tracking-widest font-bold text-sm">
+                Transmit Packet
+                <iconify-icon icon="ph:paper-plane-right-bold" class="group-hover:translate-x-1 transition-transform"></iconify-icon>
+              </span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Availability HUD & FAQ Accordion -->
+        <div class="lg:col-span-5 space-y-8">
+          <div class="bg-cyber-gray border border-white/10 p-6 space-y-4">
+            <div class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan">// Direct Channels</div>
+            <a href="mailto:hello@sys.design" class="flex items-center justify-between p-4 bg-cyber-darker border border-white/5 hover:border-cyber-neonRed/50 transition-colors">
+              <span class="font-mono text-sm">hello@sys.design</span>
+              <iconify-icon icon="ph:arrow-up-right" class="text-cyber-neonRed"></iconify-icon>
+            </a>
+            <div class="p-4 bg-cyber-darker border border-white/5 font-mono text-xs text-gray-400 flex items-center justify-between">
+              <span>Q1 / Q2 AVAILABILITY</span>
+              <span class="text-green-400">2 SLOTS OPEN</span>
+            </div>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div class="bg-cyber-gray border border-white/10 p-6 space-y-4">
+            <div class="font-mono text-xs uppercase tracking-widest text-cyber-neonOrange">// Protocol FAQ</div>
+
+            <div class="border-b border-white/10 pb-3">
+              <button type="button" data-faq-trigger="faq-1" class="w-full flex items-center justify-between text-left font-display font-bold uppercase tracking-wider text-sm py-2">
+                Typical Engagement Timeline?
+                <iconify-icon data-faq-icon icon="ph:plus-bold" class="text-cyber-neonRed transition-transform duration-300"></iconify-icon>
+              </button>
+              <div id="faq-1" class="hidden text-sm text-gray-400 font-light pt-1 pb-2">
+                Landing &amp; brand systems ship in 2–3 weeks; full-stack product builds or design systems typically run 4–8 weeks.
+              </div>
+            </div>
+
+            <div class="border-b border-white/10 pb-3">
+              <button type="button" data-faq-trigger="faq-2" class="w-full flex items-center justify-between text-left font-display font-bold uppercase tracking-wider text-sm py-2">
+                Design + Code or Design Only?
+                <iconify-icon data-faq-icon icon="ph:plus-bold" class="text-cyber-neonRed transition-transform duration-300"></iconify-icon>
+              </button>
+              <div id="faq-2" class="hidden text-sm text-gray-400 font-light pt-1 pb-2">
+                Both. I deliver Figma token systems and production React/TypeScript/WebGL implementations ready for deployment.
+              </div>
+            </div>
+
+            <div>
+              <button type="button" data-faq-trigger="faq-3" class="w-full flex items-center justify-between text-left font-display font-bold uppercase tracking-wider text-sm py-2">
+                Response Time?
+                <iconify-icon data-faq-icon icon="ph:plus-bold" class="text-cyber-neonRed transition-transform duration-300"></iconify-icon>
+              </button>
+              <div id="faq-3" class="hidden text-sm text-gray-400 font-light pt-1 pb-2">
+                All transmissions are answered within 24 business hours with a proposed technical scope.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-white/10 bg-cyber-darker pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+        <div>
+          <h2 class="font-display font-bold text-4xl md:text-6xl uppercase tracking-tighter mb-6">
+            Initiate<br>
+            <span class="text-cyber-neonRed">Comms</span>
+          </h2>
+          <p class="text-gray-400 max-w-sm mb-8">
+            Ready to compile the next big idea. Open for collaborations and freelance opportunities.
+          </p>
+          <a href="mailto:hello@sys.design" class="inline-flex items-center gap-4 text-xl font-display uppercase tracking-widest group">
+            hello@sys.design
+            <span class="w-8 h-[2px] bg-cyber-neonRed group-hover:w-16 transition-all duration-300"></span>
+          </a>
+        </div>
+        <div class="flex flex-col md:items-end justify-center gap-6 font-mono text-sm text-gray-500">
+          <div class="flex gap-6 uppercase">
+            <a href="index.html" class="hover:text-cyber-neonCyan transition-colors">[ Home ]</a>
+            <a href="work.html" class="hover:text-cyber-neonCyan transition-colors">[ Archive ]</a>
+            <a href="about.html" class="hover:text-cyber-neonCyan transition-colors">[ Dossier ]</a>
+          </div>
+          <div class="flex items-center gap-2">
+            <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+            System Status: Optimal
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-gray-600">
+        <p>&copy; 2026 SYS.DESIGN // ALL RIGHTS RESERVED.</p>
+        <p>RENDERED IN SECTOR 4</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#080506"/>
+  <defs>
+    <radialGradient id="g3" cx="35%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#FF3333" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g3)"/>
+  <g stroke="rgba(255,255,255,0.08)">
+    <polygon points="400,60 590,170 590,330 400,400 210,330 210,170" fill="rgba(255,51,51,0.05)" stroke="#FF3333" stroke-width="1.5"/>
+    <polygon points="400,110 540,190 540,310 400,360 260,310 260,190" fill="rgba(255,107,0,0.06)" stroke="#FF6B00" stroke-width="1.5"/>
+    <polygon points="400,160 490,210 490,290 400,320 310,290 310,210" fill="rgba(0,243,255,0.08)" stroke="#00F3FF" stroke-width="1.5"/>
+  </g>
+  <line x1="400" y1="60" x2="400" y2="400" stroke="rgba(255,255,255,0.18)" stroke-dasharray="4 4"/>
+  <line x1="210" y1="170" x2="590" y2="330" stroke="rgba(255,255,255,0.18)" stroke-dasharray="4 4"/>
+  <line x1="590" y1="170" x2="210" y2="330" stroke="rgba(255,255,255,0.18)" stroke-dasharray="4 4"/>
+  <text x="36" y="46" fill="#FF3333" font-family="monospace" font-size="14" letter-spacing="3">AETHER_3D // WEBGL ENGINE</text>
+</svg>
