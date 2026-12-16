@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>INITIALIZE COMMS // SYS.DESIGN</title>
+  <title>INITIALIZE COMMS // CUBE.DESIGN</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
   <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
@@ -15,9 +15,9 @@
   <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-cyber-darker/80 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="index.html" id="logo-link" class="flex items-center gap-2 group">
-        <iconify-icon icon="ph:hexagon-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
+        <iconify-icon icon="ph:cube-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
         <span class="font-display font-bold text-xl tracking-widest uppercase">
-          Sys<span class="text-cyber-neonRed">.</span>Design
+          Cube<span class="text-cyber-neonRed">.</span>Design
         </span>
       </a>
 
@@ -57,7 +57,7 @@
         <!-- Left: Transmission Terminal Form -->
         <div class="lg:col-span-7 bg-cyber-gray border border-white/10 p-6 md:p-10">
           <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-8 font-mono text-xs text-gray-400">
-            <span>TERMINAL // TX_CHANNEL_01</span>
+            <span>TERMINAL</span>
             <span class="flex items-center gap-2 text-cyber-neonCyan">
               <span class="w-2 h-2 rounded-full bg-cyber-neonCyan animate-pulse"></span>
               ENCRYPTED
@@ -65,31 +65,31 @@
           </div>
 
           <form id="comms-form" class="space-y-6" novalidate>
-            <input type="hidden" id="comms-scope" value="Design System">
+            <input type="hidden" id="comms-scope" value="Web Development">
 
             <div>
-              <label class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-3">01 // Select Mission Scope</label>
+              <label class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-3">Select Mission Scope</label>
               <div class="flex flex-wrap gap-2">
-                <button type="button" data-scope-pill="Design System" class="px-4 py-2 border border-cyber-neonCyan text-cyber-neonCyan bg-cyber-neonCyan/10 font-mono text-xs uppercase transition-all">Design System</button>
-                <button type="button" data-scope-pill="Web App / UI" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">Web App / UI</button>
-                <button type="button" data-scope-pill="WebGL / Motion" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">WebGL / Motion</button>
-                <button type="button" data-scope-pill="Advisory" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">Advisory</button>
+                <button type="button" data-scope-pill="Web Development" class="px-4 py-2 border border-cyber-neonCyan text-cyber-neonCyan bg-cyber-neonCyan/10 font-mono text-xs uppercase transition-all">Web Development</button>
+                <button type="button" data-scope-pill="UI/UX Design" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">UI/UX Design</button>
+                <button type="button" data-scope-pill="IoT / Dashboard" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">IoT / Dashboard</button>
+                <button type="button" data-scope-pill="Internship / Collab" class="px-4 py-2 border border-white/10 text-gray-400 hover:border-white/30 font-mono text-xs uppercase transition-all">Internship / Collab</button>
               </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <label for="comms-name" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">02 // Callsign / Name</label>
+                <label for="comms-name" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">Name</label>
                 <input id="comms-name" type="text" required placeholder="Alex Mercer" class="w-full bg-cyber-darker border border-white/10 px-4 py-3 text-white font-body focus:outline-none focus:border-cyber-neonCyan transition-colors">
               </div>
               <div>
-                <label for="comms-email" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">03 // Return Frequency (Email)</label>
+                <label for="comms-email" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">Return Frequency (Email)</label>
                 <input id="comms-email" type="email" required placeholder="alex@company.io" class="w-full bg-cyber-darker border border-white/10 px-4 py-3 text-white font-body focus:outline-none focus:border-cyber-neonCyan transition-colors">
               </div>
             </div>
 
             <div>
-              <label for="comms-message" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">04 // Mission Payload</label>
+              <label for="comms-message" class="block font-mono text-xs uppercase tracking-widest text-gray-400 mb-2">Mission Payload</label>
               <textarea id="comms-message" rows="5" required placeholder="Describe timeline, goals, and technical constraints..." class="w-full bg-cyber-darker border border-white/10 px-4 py-3 text-white font-body focus:outline-none focus:border-cyber-neonCyan transition-colors"></textarea>
             </div>
 
@@ -109,9 +109,9 @@
         <!-- Right: Availability HUD & FAQ Accordion -->
         <div class="lg:col-span-5 space-y-8">
           <div class="bg-cyber-gray border border-white/10 p-6 space-y-4">
-            <div class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan">// Direct Channels</div>
-            <a href="mailto:hello@sys.design" class="flex items-center justify-between p-4 bg-cyber-darker border border-white/5 hover:border-cyber-neonRed/50 transition-colors">
-              <span class="font-mono text-sm">hello@sys.design</span>
+            <div class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan">Direct Channels</div>
+            <a href="mailto:rallion.bagnol@hcdc.edu.ph" class="flex items-center justify-between p-4 bg-cyber-darker border border-white/5 hover:border-cyber-neonRed/50 transition-colors">
+              <span class="font-mono text-sm">rallion.bagnol@hcdc.edu.ph</span>
               <iconify-icon icon="ph:arrow-up-right" class="text-cyber-neonRed"></iconify-icon>
             </a>
             <div class="p-4 bg-cyber-darker border border-white/5 font-mono text-xs text-gray-400 flex items-center justify-between">
@@ -122,7 +122,7 @@
 
           <!-- FAQ Accordion -->
           <div class="bg-cyber-gray border border-white/10 p-6 space-y-4">
-            <div class="font-mono text-xs uppercase tracking-widest text-cyber-neonOrange">// Protocol FAQ</div>
+            <div class="font-mono text-xs uppercase tracking-widest text-cyber-neonOrange">Protocol FAQ</div>
 
             <div class="border-b border-white/10 pb-3">
               <button type="button" data-faq-trigger="faq-1" class="w-full flex items-center justify-between text-left font-display font-bold uppercase tracking-wider text-sm py-2">
@@ -162,19 +162,15 @@
   <!-- Footer -->
   <footer class="relative z-10 border-t border-white/10 bg-cyber-darker pt-20 pb-10">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
         <div>
           <h2 class="font-display font-bold text-4xl md:text-6xl uppercase tracking-tighter mb-6">
             Initiate<br>
             <span class="text-cyber-neonRed">Comms</span>
           </h2>
-          <p class="text-gray-400 max-w-sm mb-8">
+          <p class="text-gray-400 max-w-sm">
             Ready to compile the next big idea. Open for collaborations and freelance opportunities.
           </p>
-          <a href="mailto:hello@sys.design" class="inline-flex items-center gap-4 text-xl font-display uppercase tracking-widest group">
-            hello@sys.design
-            <span class="w-8 h-[2px] bg-cyber-neonRed group-hover:w-16 transition-all duration-300"></span>
-          </a>
         </div>
         <div class="flex flex-col md:items-end justify-center gap-6 font-mono text-sm text-gray-500">
           <div class="flex gap-6 uppercase">
@@ -187,10 +183,6 @@
             System Status: Optimal
           </div>
         </div>
-      </div>
-      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-gray-600">
-        <p>&copy; 2026 SYS.DESIGN // ALL RIGHTS RESERVED.</p>
-        <p>RENDERED IN SECTOR 4</p>
       </div>
     </div>
   </footer>

@@ -10,6 +10,49 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // 1b. Smart Auto-Hide Navbar (hide on scroll down, reveal after sustained scroll up)
+  const navbar = document.querySelector('nav.fixed');
+  if (navbar) {
+    let lastScrollY = Math.max(window.scrollY, 0);
+    let upScrollDistance = 0;
+    const hideStartY = 80;
+    const showUpThreshold = 48;
+    let ticking = false;
+
+    const updateNavbarVisibility = () => {
+      const currentY = Math.max(window.scrollY, 0);
+      const delta = currentY - lastScrollY;
+      const isMenuOpen = mobileDrawer && !mobileDrawer.classList.contains('hidden');
+
+      if (isMenuOpen || currentY <= hideStartY) {
+        navbar.classList.remove('nav-hidden');
+        upScrollDistance = 0;
+      } else if (delta > 4) {
+        upScrollDistance = 0;
+        navbar.classList.add('nav-hidden');
+      } else if (delta < 0) {
+        upScrollDistance += Math.abs(delta);
+        if (upScrollDistance >= showUpThreshold) {
+          navbar.classList.remove('nav-hidden');
+        }
+      }
+
+      lastScrollY = currentY;
+      ticking = false;
+    };
+
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!ticking) {
+          window.requestAnimationFrame(updateNavbarVisibility);
+          ticking = true;
+        }
+      },
+      { passive: true }
+    );
+  }
+
   // 2. Scroll Reveal Observer
   const revealEls = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window) {
@@ -111,7 +154,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         pill.classList.remove('border-white/10', 'text-gray-400');
         pill.classList.add('border-cyber-neonCyan', 'text-cyber-neonCyan', 'bg-cyber-neonCyan/10');
-        scopeInput.value = pill.getAttribute('data-scope-pill') || 'Design System';
+        scopeInput.value = pill.getAttribute('data-scope-pill') || 'Web Development';
       });
     });
   }

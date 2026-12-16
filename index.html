@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SYS.DESIGN // Cyberpunk Tech Portfolio</title>
+  <title>CUBE.DESIGN // Cyberpunk Tech Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
   <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
@@ -15,9 +15,9 @@
   <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-cyber-darker/80 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="index.html" id="logo-link" class="flex items-center gap-2 group">
-        <iconify-icon icon="ph:hexagon-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
+        <iconify-icon icon="ph:cube-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
         <span class="font-display font-bold text-xl tracking-widest uppercase">
-          Sys<span class="text-cyber-neonRed">.</span>Design
+          Cube<span class="text-cyber-neonRed">.</span>Design
         </span>
       </a>
 
@@ -48,27 +48,26 @@
 
   <!-- Hero Section -->
   <main class="flex-1 pt-20">
-    <section class="relative min-h-[calc(100vh-5rem)] flex items-center overflow-hidden">
+    <section class="relative min-h-[calc(100vh-5rem)] flex flex-col justify-between lg:flex-row lg:items-center overflow-hidden">
       <!-- Radial Neon Glow Overlays -->
       <div class="absolute -top-24 -left-24 w-[480px] h-[480px] bg-cyber-neonRed/15 rounded-full blur-[130px] pointer-events-none"></div>
-      <div class="absolute bottom-0 right-0 w-[520px] h-[520px] bg-cyber-neonCyan/10 rounded-full blur-[150px] pointer-events-none"></div>
+      <div class="absolute bottom-0 right-0 w-[560px] h-[560px] bg-cyber-neonCyan/15 rounded-full blur-[150px] pointer-events-none"></div>
 
-      <div class="max-w-7xl mx-auto px-6 py-16 md:py-24 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+      <div class="max-w-7xl mx-auto px-6 pt-12 md:pt-16 lg:py-20 w-full relative z-20 pointer-events-none">
         <!-- Left Column: Glitch Headline & CTA -->
-        <div class="lg:col-span-7 space-y-8">
+        <div class="lg:max-w-[54%] space-y-8 pointer-events-auto">
           <div class="inline-flex items-center gap-3 px-3 py-1.5 border border-white/10 bg-cyber-gray/80 backdrop-blur-sm font-mono text-xs text-cyber-neonCyan uppercase tracking-widest">
             <span class="w-2 h-2 rounded-full bg-cyber-neonCyan animate-ping"></span>
-            System Online // Sector 04 Creative Engineer
+            System Online
           </div>
 
           <h1 class="font-display font-extrabold text-5xl sm:text-7xl lg:text-8xl uppercase leading-[0.92] tracking-tight">
-            Digital<br>
-            <span class="glitch-text text-cyber-neonRed text-glow-red" data-text="Creation">Creation</span><br>
-            Engineered
+            <span class="glitch-text text-cyber-neonRed text-glow-red" data-text="RALLION">RALLION</span><br>
+             BAGNOL
           </h1>
 
           <p class="text-gray-400 text-lg md:text-xl max-w-xl font-light leading-relaxed">
-            Architecting high-contrast interfaces, WebGL experiences, and resilient design systems at the intersection of cybernetic aesthetics and production code.
+            Exploring the intersection of cybernetic aesthetics, interactive experiences, and resilient digital systems.
           </p>
 
           <div class="flex flex-wrap items-center gap-6 pt-2">
@@ -87,31 +86,15 @@
             </a>
           </div>
         </div>
+      </div>
 
-        <!-- Right Column: Rotating Tech Circles & Floating HUD -->
-        <div class="lg:col-span-5 flex items-center justify-center relative">
-          <div class="relative w-72 h-72 sm:w-96 sm:h-96 animate-float flex items-center justify-center">
-            <!-- Outer Dashed Ring -->
-            <div class="absolute inset-0 rounded-full border border-dashed border-cyber-neonRed/40 animate-spin-slow"></div>
-            <!-- Middle Cyan Ring -->
-            <div class="absolute inset-6 rounded-full border border-cyber-neonCyan/30 animate-spin-reverse"></div>
-            <!-- Inner Core -->
-            <div class="absolute inset-14 rounded-full bg-cyber-gray/90 border border-white/10 backdrop-blur-md flex flex-col items-center justify-center text-center p-6 animate-pulse-glow">
-              <iconify-icon icon="ph:cpu-duotone" class="text-5xl text-cyber-neonCyan mb-3"></iconify-icon>
-              <span class="font-mono text-[11px] uppercase tracking-widest text-gray-400">Core Architecture</span>
-              <span class="font-display font-bold text-2xl uppercase tracking-wider mt-1">UX // DEV</span>
-              <span class="font-mono text-[10px] text-cyber-neonRed mt-2">FPS: 60.0 // SYNCED</span>
-            </div>
-
-            <!-- Floating Telemetry Badges -->
-            <div class="absolute -top-2 right-6 px-3 py-1.5 bg-cyber-darker border border-cyber-neonRed/50 font-mono text-[10px] uppercase tracking-wider text-cyber-neonRed">
-              01. Systems
-            </div>
-            <div class="absolute bottom-6 -left-4 px-3 py-1.5 bg-cyber-darker border border-cyber-neonCyan/50 font-mono text-[10px] uppercase tracking-wider text-cyber-neonCyan">
-              02. Motion
-            </div>
-          </div>
-        </div>
+      <!-- Right Column: Operator Portrait -->
+      <div class="group mt-8 lg:mt-0 flex items-end justify-center lg:justify-end lg:absolute lg:bottom-0 lg:right-0 xl:right-[3%] 2xl:right-[5%] relative z-10 pointer-events-auto">
+        <img
+          src="assets/images/hero-portrait.png"
+          alt="Rallion Bagnol"
+          class="w-full max-w-[480px] sm:max-w-[540px] lg:max-w-none lg:w-auto lg:h-[min(86vh,60vw,860px)] object-contain object-bottom block select-none origin-bottom transition-transform duration-500 ease-out group-hover:scale-105 will-change-transform"
+        >
       </div>
     </section>
 
@@ -119,13 +102,11 @@
     <section class="border-y border-white/10 bg-cyber-darker/90 py-5 overflow-hidden marquee-wrapper">
       <div class="animate-marquee flex items-center gap-12 font-display font-bold text-xl md:text-2xl uppercase tracking-widest text-gray-400">
         <span class="flex items-center gap-4"><span class="text-cyber-neonRed">//</span> Design Systems</span>
-        <span class="flex items-center gap-4"><span class="text-cyber-neonCyan">//</span> WebGL &amp; Shaders</span>
-        <span class="flex items-center gap-4"><span class="text-cyber-neonOrange">//</span> Full-Stack Architecture</span>
+        <span class="flex items-center gap-4"><span class="text-cyber-neonOrange">//</span> Full Architecture</span>
         <span class="flex items-center gap-4"><span class="text-cyber-neonRed">//</span> Micro-Interactions</span>
         <span class="flex items-center gap-4"><span class="text-cyber-neonCyan">//</span> Neural Interfaces</span>
         <span class="flex items-center gap-4"><span class="text-cyber-neonRed">//</span> Design Systems</span>
-        <span class="flex items-center gap-4"><span class="text-cyber-neonCyan">//</span> WebGL &amp; Shaders</span>
-        <span class="flex items-center gap-4"><span class="text-cyber-neonOrange">//</span> Full-Stack Architecture</span>
+        <span class="flex items-center gap-4"><span class="text-cyber-neonOrange">//</span> Full Architecture</span>
         <span class="flex items-center gap-4"><span class="text-cyber-neonRed">//</span> Micro-Interactions</span>
         <span class="flex items-center gap-4"><span class="text-cyber-neonCyan">//</span> Neural Interfaces</span>
       </div>
@@ -135,11 +116,11 @@
     <section id="work" class="max-w-7xl mx-auto px-6 py-24">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14" data-reveal>
         <div>
-          <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed mb-3">// Selected Deployments</p>
+          <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed mb-3">Selected Deployments</p>
           <h2 class="font-display font-bold text-4xl md:text-6xl uppercase tracking-tight">Featured Works</h2>
         </div>
         <a href="work.html" class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan hover:text-white transition-colors flex items-center gap-2">
-          View Full Archive [06]
+          View Full Archive [03]
           <iconify-icon icon="ph:arrow-up-right-bold"></iconify-icon>
         </a>
       </div>
@@ -151,16 +132,12 @@
           <div class="relative bg-cyber-gray border border-white/5 p-4 transition-all duration-300 group-hover:border-cyber-neonRed/50">
             <div class="relative aspect-video overflow-hidden mb-6 bg-black">
               <div class="absolute inset-0 bg-cyber-neonRed/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
-              <img src="assets/images/proj-neural.svg" alt="Neural OS Telemetry Dashboard" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
-              <div class="absolute top-4 right-4 z-20 flex gap-2">
-                <span class="px-2 py-1 bg-black/80 backdrop-blur-sm border border-white/20 text-[10px] font-mono text-white">UX</span>
-                <span class="px-2 py-1 bg-black/80 backdrop-blur-sm border border-white/20 text-[10px] font-mono text-white">DEV</span>
-              </div>
+              <img src="assets/images/proj-pickwise.png" alt="PickWise Tactical Coach" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
             </div>
             <div class="flex justify-between items-start">
               <div>
-                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mb-2 group-hover:text-cyber-neonRed transition-colors">Neural OS v4</h3>
-                <p class="text-sm text-gray-400 font-light">Real-time biometric &amp; telemetry command interface for autonomous robotics.</p>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mb-2 group-hover:text-cyber-neonRed transition-colors">PickWise</h3>
+                <p class="text-sm text-gray-400 font-light">Interactive gaming assistant providing Dota 2 strategies, hero suggestions, and player guidance.</p>
               </div>
               <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonRed group-hover:border-cyber-neonRed transition-all shrink-0">
                 <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
@@ -175,16 +152,12 @@
           <div class="relative bg-cyber-gray border border-white/5 p-4 transition-all duration-300 group-hover:border-cyber-neonCyan/50">
             <div class="relative aspect-video overflow-hidden mb-6 bg-black">
               <div class="absolute inset-0 bg-cyber-neonCyan/20 mix-blend-overlay z-10 group-hover:opacity-0 transition-opacity duration-300"></div>
-              <img src="assets/images/proj-kinetic.svg" alt="Kinetic Grid Fintech Exchange" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
-              <div class="absolute top-4 right-4 z-20 flex gap-2">
-                <span class="px-2 py-1 bg-black/80 backdrop-blur-sm border border-white/20 text-[10px] font-mono text-white">SYSTEMS</span>
-                <span class="px-2 py-1 bg-black/80 backdrop-blur-sm border border-white/20 text-[10px] font-mono text-white">UI</span>
-              </div>
+              <img src="assets/images/proj-pharmalink.jpg" alt="PharmaLink" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
             </div>
             <div class="flex justify-between items-start">
               <div>
-                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mb-2 group-hover:text-cyber-neonCyan transition-colors">Kinetic Grid</h3>
-                <p class="text-sm text-gray-400 font-light">Sub-millisecond liquidity terminal with adaptive dark-mode data density.</p>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wider mb-2 group-hover:text-cyber-neonCyan transition-colors">PharmaLink</h3>
+                <p class="text-sm text-gray-400 font-light">Modern online pharmacy platform with streamlined medicine ordering, secure transactions, and efficient prescription management..</p>
               </div>
               <div class="w-10 h-10 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-cyber-neonCyan group-hover:text-black group-hover:border-cyber-neonCyan transition-all shrink-0">
                 <iconify-icon icon="ph:arrow-up-right" class="text-xl"></iconify-icon>
@@ -200,19 +173,15 @@
   <footer class="relative z-10 border-t border-white/10 bg-cyber-darker pt-20 pb-10">
     <div class="absolute top-0 right-0 w-64 h-64 bg-cyber-neonRed/5 blur-[100px] pointer-events-none"></div>
     <div class="max-w-7xl mx-auto px-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
         <div>
           <h2 class="font-display font-bold text-4xl md:text-6xl uppercase tracking-tighter mb-6">
             Initiate<br>
             <span class="text-cyber-neonRed">Comms</span>
           </h2>
-          <p class="text-gray-400 max-w-sm mb-8">
+          <p class="text-gray-400 max-w-sm">
             Ready to compile the next big idea. Open for collaborations and freelance opportunities.
           </p>
-          <a href="mailto:hello@sys.design" id="contact-email" class="inline-flex items-center gap-4 text-xl font-display uppercase tracking-widest group">
-            hello@sys.design
-            <span class="w-8 h-[2px] bg-cyber-neonRed group-hover:w-16 transition-all duration-300"></span>
-          </a>
         </div>
         <div class="flex flex-col md:items-end justify-center gap-6 font-mono text-sm text-gray-500">
           <div class="flex gap-6 uppercase">
@@ -225,10 +194,6 @@
             System Status: Optimal
           </div>
         </div>
-      </div>
-      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-gray-600">
-        <p>&copy; 2026 SYS.DESIGN // ALL RIGHTS RESERVED.</p>
-        <p>RENDERED IN SECTOR 4</p>
       </div>
     </div>
   </footer>

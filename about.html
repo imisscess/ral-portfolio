@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ABOUT OPERATOR // SYS.DESIGN</title>
+  <title>ABOUT OPERATOR // CUBE.DESIGN</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
   <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
@@ -15,9 +15,9 @@
   <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-cyber-darker/80 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="index.html" id="logo-link" class="flex items-center gap-2 group">
-        <iconify-icon icon="ph:hexagon-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
+        <iconify-icon icon="ph:cube-duotone" class="text-3xl text-cyber-neonRed group-hover:text-cyber-neonCyan transition-colors duration-500"></iconify-icon>
         <span class="font-display font-bold text-xl tracking-widest uppercase">
-          Sys<span class="text-cyber-neonRed">.</span>Design
+          Cube<span class="text-cyber-neonRed">.</span>Design
         </span>
       </a>
 
@@ -48,77 +48,97 @@
   <main class="flex-1 pt-28 pb-24">
     <!-- Operator Dossier Split -->
     <section class="max-w-7xl mx-auto px-6 mb-24">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start lg:items-stretch">
         <!-- Left: Holographic ID Card -->
-        <div class="lg:col-span-5 bg-cyber-gray border border-white/10 p-6 relative overflow-hidden">
+        <div class="lg:col-span-5 bg-cyber-gray border border-white/10 p-6 relative overflow-hidden flex flex-col">
           <div class="absolute top-0 right-0 w-32 h-32 bg-cyber-neonCyan/10 blur-2xl pointer-events-none"></div>
           <div class="flex items-center justify-between font-mono text-xs text-gray-500 mb-6">
-            <span>ID // SYS-OP-04</span>
-            <span class="text-cyber-neonCyan">CLEARANCE: LEVEL 5</span>
+            <span class="text-cyber-neonCyan">RALLION BAGNOL</span>
           </div>
-          <div class="aspect-square bg-cyber-darker border border-white/10 mb-6 flex items-center justify-center relative overflow-hidden">
-            <div class="w-48 h-48 rounded-full border border-dashed border-cyber-neonCyan/40 animate-spin-slow flex items-center justify-center">
-              <iconify-icon icon="ph:user-focus-duotone" class="text-7xl text-cyber-neonCyan"></iconify-icon>
-            </div>
-            <div class="absolute bottom-3 left-3 px-2 py-1 bg-black/80 border border-white/10 font-mono text-[10px] text-cyber-neonRed">
-              LOCATION: SECTOR 04 // REMOTE
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-4 font-mono text-xs">
-            <div class="p-3 bg-cyber-darker border border-white/5">
-              <div class="text-gray-500">EXPERIENCE</div>
-              <div class="text-white font-bold text-lg mt-1">7+ YEARS</div>
-            </div>
-            <div class="p-3 bg-cyber-darker border border-white/5">
-              <div class="text-gray-500">DEPLOYMENTS</div>
-              <div class="text-cyber-neonRed font-bold text-lg mt-1">48 SHIPPED</div>
-            </div>
+          <div class="group aspect-square lg:aspect-auto lg:flex-1 bg-cyber-darker border border-white/10 flex items-end justify-center relative overflow-hidden">
+            <div class="absolute -bottom-10 -left-10 w-44 h-44 bg-cyber-neonRed/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -top-10 -right-10 w-44 h-44 bg-cyber-neonCyan/15 rounded-full blur-3xl pointer-events-none"></div>
+            <img
+              src="assets/images/hero-portrait.png"
+              alt="Rallion Bagnol"
+              class="w-full h-full object-contain object-bottom block select-none relative z-10 origin-bottom transition-transform duration-500 ease-out group-hover:scale-105"
+            >
           </div>
         </div>
 
         <!-- Right: Narrative + Skill Bars -->
         <div class="lg:col-span-7 space-y-8">
           <div>
-            <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan mb-3">// Index 04 — Operator Profile</p>
+            <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan mb-3">Index 04 — Operator Profile</p>
             <h1 class="font-display font-extrabold text-5xl md:text-6xl uppercase tracking-tight mb-6">
-              Design Engineer &amp; <span class="text-cyber-neonCyan">Systems</span> Architect
+              DIGITAL BUILDER &amp; <span class="text-cyber-neonCyan">CREATIVE</span> THINKER
             </h1>
             <p class="text-gray-400 text-lg font-light leading-relaxed">
-              I bridge high-contrast visual direction with production-grade front-end engineering. Every interface is treated as a living system—engineered for clarity under pressure, tactile micro-interactions, and 60fps performance.
+              I'm an aspiring developer passionate about building websites and applications that turn creative ideas into reality. I enjoy exploring new technologies, experimenting with modern designs, and using AI-assisted tools to make development more efficient. I'm always eager to learn, improve my skills, and create meaningful digital experiences.
             </p>
           </div>
 
           <!-- Animated Skill Proficiency Bars -->
           <div class="space-y-5 pt-4" data-reveal>
-            <h2 class="font-mono text-xs uppercase tracking-widest text-gray-400">// Core Diagnostics</h2>
+            <h2 class="font-mono text-xs uppercase tracking-widest text-gray-400">Core Diagnostics</h2>
 
             <div>
               <div class="flex justify-between font-mono text-xs mb-2">
-                <span>Design Systems &amp; UI Architecture</span>
-                <span class="text-cyber-neonRed">96%</span>
+                <span>Web Development</span>
+                <span class="text-cyber-neonRed">86%</span>
               </div>
               <div class="h-2 bg-cyber-gray border border-white/10 overflow-hidden">
-                <div class="h-full bg-cyber-neonRed skill-bar-fill" style="--target-width: 96%"></div>
+                <div class="h-full bg-cyber-neonRed skill-bar-fill" style="--target-width: 86%"></div>
               </div>
             </div>
 
             <div>
               <div class="flex justify-between font-mono text-xs mb-2">
-                <span>TypeScript / React / Next.js</span>
-                <span class="text-cyber-neonCyan">94%</span>
+                <span>Front-End Development</span>
+                <span class="text-cyber-neonCyan">84%</span>
               </div>
               <div class="h-2 bg-cyber-gray border border-white/10 overflow-hidden">
-                <div class="h-full bg-cyber-neonCyan skill-bar-fill" style="--target-width: 94%"></div>
+                <div class="h-full bg-cyber-neonCyan skill-bar-fill" style="--target-width: 84%"></div>
               </div>
             </div>
 
             <div>
               <div class="flex justify-between font-mono text-xs mb-2">
-                <span>WebGL / GLSL Shaders / Motion</span>
-                <span class="text-cyber-neonOrange">88%</span>
+                <span>UI/UX Design</span>
+                <span class="text-cyber-neonOrange">82%</span>
               </div>
               <div class="h-2 bg-cyber-gray border border-white/10 overflow-hidden">
-                <div class="h-full bg-cyber-neonOrange skill-bar-fill" style="--target-width: 88%"></div>
+                <div class="h-full bg-cyber-neonOrange skill-bar-fill" style="--target-width: 82%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono text-xs mb-2">
+                <span>AI-Assisted Development</span>
+                <span class="text-cyber-neonRed">88%</span>
+              </div>
+              <div class="h-2 bg-cyber-gray border border-white/10 overflow-hidden">
+                <div class="h-full bg-cyber-neonRed skill-bar-fill" style="--target-width: 88%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono text-xs mb-2">
+                <span>Database Management</span>
+                <span class="text-cyber-neonCyan">76%</span>
+              </div>
+              <div class="h-2 bg-cyber-gray border border-white/10 overflow-hidden">
+                <div class="h-full bg-cyber-neonCyan skill-bar-fill" style="--target-width: 76%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-mono text-xs mb-2">
+                <span>Problem Solving</span>
+                <span class="text-cyber-neonOrange">85%</span>
+              </div>
+              <div class="h-2 bg-cyber-gray border border-white/10 overflow-hidden">
+                <div class="h-full bg-cyber-neonOrange skill-bar-fill" style="--target-width: 85%"></div>
               </div>
             </div>
           </div>
@@ -126,39 +146,166 @@
       </div>
     </section>
 
-    <!-- Execution Log Timeline -->
-    <section class="max-w-7xl mx-auto px-6">
+    <!-- Cebu Tour Cover Flow Gallery -->
+    <section id="cebu-tour" class="max-w-7xl mx-auto px-6 mb-24">
       <div class="mb-10" data-reveal>
-        <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed mb-2">// Execution Log</p>
-        <h2 class="font-display font-bold text-3xl md:text-5xl uppercase">Career Trajectory</h2>
+        <h2 class="font-display font-bold text-3xl md:text-5xl uppercase">Cebu Tour</h2>
       </div>
 
-      <div class="space-y-4">
-        <div class="bg-cyber-gray border border-white/10 p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-cyber-neonRed/50 transition-colors" data-reveal>
+      <div class="border border-white/10 bg-cyber-darker overflow-hidden h-[420px] sm:h-[500px] lg:h-[560px]" data-reveal>
+        <div id="cebu-cover-flow" class="w-full h-full"></div>
+      </div>
+    </section>
+
+    <!-- Cebu Tour Certificate -->
+    <section id="cebu-certificate" class="max-w-7xl mx-auto px-6 mb-24">
+      <div class="mb-10" data-reveal>
+        <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonOrange mb-2">Certificate of Completion</p>
+        <h2 class="font-display font-bold text-3xl md:text-5xl uppercase">Certificate</h2>
+      </div>
+
+      <div class="max-w-4xl mx-auto bg-cyber-gray border border-white/10 p-4 md:p-6 relative group hover:border-cyber-neonCyan/40 transition-colors" data-reveal>
+        <img
+          src="assets/images/cebu-certificate.jpg"
+          alt="Certificate of Completion — Educational Tour in Cebu awarded to Rallion M. Bagnol"
+          class="w-full h-auto block"
+        >
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="max-w-7xl mx-auto px-6">
+      <div class="mb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-6" data-reveal>
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed mb-2">Curriculum Vitae</p>
+          <h2 class="font-display font-bold text-3xl md:text-5xl uppercase">Resume</h2>
+        </div>
+        <button type="button" onclick="window.print()" data-print-hide class="group relative px-6 py-3 bg-transparent overflow-hidden inline-flex items-center gap-2 self-start sm:self-auto">
+          <div class="absolute inset-0 w-full h-full border border-cyber-neonCyan/60 group-hover:border-cyber-neonCyan transition-colors duration-300"></div>
+          <div class="absolute inset-0 w-0 h-full bg-cyber-neonCyan group-hover:w-full transition-all duration-500 ease-out"></div>
+          <span class="relative flex items-center gap-2 font-mono uppercase tracking-widest text-xs font-bold text-cyber-neonCyan group-hover:text-black transition-colors">
+            <iconify-icon icon="ph:printer-duotone" class="text-base"></iconify-icon>
+            Print / Save PDF
+          </span>
+        </button>
+      </div>
+
+      <div id="resume-sheet" class="bg-cyber-gray border border-white/10 p-6 md:p-10 space-y-10" data-reveal>
+        <!-- Resume Header & Professional Links -->
+        <div class="border-b border-white/10 pb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div>
-            <span class="font-mono text-xs text-cyber-neonRed">2024 — PRESENT</span>
-            <h3 class="font-display font-bold text-2xl uppercase mt-1">Principal Design Engineer // Sys.Design</h3>
-            <p class="text-sm text-gray-400 mt-1">Leading futuristic product interfaces, token compilers, and interactive WebGL experiences for AI &amp; fintech teams.</p>
+            <h3 class="font-display font-extrabold text-3xl md:text-4xl uppercase tracking-tight">Rallion Bagnol</h3>
+            <p class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan mt-2">
+              BS Information Technology Student // Aspiring Web &amp; Front-End Developer
+            </p>
           </div>
-          <span class="font-mono text-xs px-3 py-1 border border-white/10 text-gray-300 shrink-0">LEADERSHIP</span>
+          <div class="flex flex-wrap lg:justify-end gap-x-6 gap-y-2 font-mono text-xs text-gray-300">
+            <a href="mailto:rallion.bagnol@hcdc.edu.ph" class="inline-flex items-center gap-2 hover:text-cyber-neonRed transition-colors">
+              <iconify-icon icon="ph:envelope-simple-duotone" class="text-base text-cyber-neonRed"></iconify-icon>
+              rallion.bagnol@hcdc.edu.ph
+            </a>
+            <a href="https://github.com/imisscess" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-cyber-neonCyan transition-colors">
+              <iconify-icon icon="ph:github-logo-duotone" class="text-base text-cyber-neonCyan"></iconify-icon>
+              github.com/imisscess
+            </a>
+            <a href="https://ral-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-cyber-neonOrange transition-colors">
+              <iconify-icon icon="ph:globe-duotone" class="text-base text-cyber-neonOrange"></iconify-icon>
+              ral-portfolio.vercel.app
+            </a>
+          </div>
         </div>
 
-        <div class="bg-cyber-gray border border-white/10 p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-cyber-neonCyan/50 transition-colors" data-reveal>
-          <div>
-            <span class="font-mono text-xs text-cyber-neonCyan">2021 — 2024</span>
-            <h3 class="font-display font-bold text-2xl uppercase mt-1">Senior Staff UI Engineer // Hyperion Labs</h3>
-            <p class="text-sm text-gray-400 mt-1">Architected real-time telemetry dashboards and cut bundle latency by 62% across 14 micro-frontends.</p>
-          </div>
-          <span class="font-mono text-xs px-3 py-1 border border-white/10 text-gray-300 shrink-0">SYSTEMS</span>
+        <!-- Profile Summary -->
+        <div class="space-y-3">
+          <h4 class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed">Profile Summary</h4>
+          <p class="text-gray-300 text-sm md:text-base font-light leading-relaxed max-w-4xl">
+            Aspiring developer passionate about building websites and applications that turn creative ideas into reality. Experienced in designing responsive web interfaces, integrating AI-assisted development workflows, and building project-based systems spanning chatbots, e-commerce, and Arduino-connected dashboards.
+          </p>
         </div>
 
-        <div class="bg-cyber-gray border border-white/10 p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-cyber-neonOrange/50 transition-colors" data-reveal>
-          <div>
-            <span class="font-mono text-xs text-cyber-neonOrange">2019 — 2021</span>
-            <h3 class="font-display font-bold text-2xl uppercase mt-1">Interactive Technologist // Vector Studio</h3>
-            <p class="text-sm text-gray-400 mt-1">Built award-winning product launches combining GSAP choreography, custom shaders, and responsive typography.</p>
+        <!-- Education & Relevant Coursework -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-2 border-t border-white/10">
+          <div class="space-y-4">
+            <h4 class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan">Education</h4>
+            <div class="bg-cyber-darker border border-white/10 p-5 space-y-1.5">
+              <div class="font-display font-bold text-lg uppercase tracking-wide">Bachelor of Science in Information Technology</div>
+              <div class="font-mono text-xs text-cyber-neonCyan">Holy Cross of Davao College</div>
+              <p class="font-mono text-xs text-gray-400 pt-1">Undergraduate // Currently Studying</p>
+            </div>
           </div>
-          <span class="font-mono text-xs px-3 py-1 border border-white/10 text-gray-300 shrink-0">MOTION</span>
+
+          <div class="space-y-4">
+            <h4 class="font-mono text-xs uppercase tracking-widest text-cyber-neonOrange">Relevant Coursework</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 font-mono text-xs">
+              <div class="px-3.5 py-2.5 bg-cyber-darker border border-white/10 text-gray-200">Database Management</div>
+              <div class="px-3.5 py-2.5 bg-cyber-darker border border-white/10 text-gray-200">Web Development</div>
+              <div class="px-3.5 py-2.5 bg-cyber-darker border border-white/10 text-gray-200">Object-Oriented Programming</div>
+              <div class="px-3.5 py-2.5 bg-cyber-darker border border-white/10 text-gray-200">Systems Analysis and Design</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="space-y-4 pt-2 border-t border-white/10">
+          <h4 class="font-mono text-xs uppercase tracking-widest text-cyber-neonRed">Technical Skills</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 font-mono text-xs">
+            <div class="bg-cyber-darker border border-white/10 p-4 space-y-2">
+              <div class="text-cyber-neonRed uppercase tracking-widest text-[10px]">Languages</div>
+              <div class="text-gray-200">Java, C++</div>
+            </div>
+            <div class="bg-cyber-darker border border-white/10 p-4 space-y-2">
+              <div class="text-cyber-neonCyan uppercase tracking-widest text-[10px]">Frontend</div>
+              <div class="text-gray-200">HTML, CSS, JavaScript, React</div>
+            </div>
+            <div class="bg-cyber-darker border border-white/10 p-4 space-y-2">
+              <div class="text-cyber-neonOrange uppercase tracking-widest text-[10px]">Database</div>
+              <div class="text-gray-200">MySQL, Firebase</div>
+            </div>
+            <div class="bg-cyber-darker border border-white/10 p-4 space-y-2">
+              <div class="text-cyber-neonRed uppercase tracking-widest text-[10px]">Tools</div>
+              <div class="text-gray-200">VS Code, Git, GitHub</div>
+            </div>
+            <div class="bg-cyber-darker border border-white/10 p-4 space-y-2 md:col-span-2">
+              <div class="text-cyber-neonCyan uppercase tracking-widest text-[10px]">Other</div>
+              <div class="text-gray-200">AI-assisted development, UI/UX design</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Contributions -->
+        <div class="space-y-4 pt-2 border-t border-white/10">
+          <h4 class="font-mono text-xs uppercase tracking-widest text-cyber-neonCyan">Project Contributions</h4>
+          <div class="grid grid-cols-1 gap-4">
+            <div class="bg-cyber-darker border border-white/10 p-5 md:p-6 hover:border-cyber-neonRed/40 transition-colors">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <h5 class="font-display font-bold text-xl uppercase tracking-wide">PickWise</h5>
+                <span class="font-mono text-[11px] uppercase tracking-widest text-cyber-neonRed">AI Chatbot // Web Interface</span>
+              </div>
+              <p class="text-sm text-gray-300 font-light leading-relaxed">
+                Developed an AI-powered Dota 2 chatbot with hero recommendations and gaming insights.
+              </p>
+            </div>
+
+            <div class="bg-cyber-darker border border-white/10 p-5 md:p-6 hover:border-cyber-neonCyan/40 transition-colors">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <h5 class="font-display font-bold text-xl uppercase tracking-wide">PharmaLink</h5>
+                <span class="font-mono text-[11px] uppercase tracking-widest text-cyber-neonCyan">E-Commerce // Web Application</span>
+              </div>
+              <p class="text-sm text-gray-300 font-light leading-relaxed">
+                Developed an online pharmacy platform with product browsing and ordering features.
+              </p>
+            </div>
+
+            <div class="bg-cyber-darker border border-white/10 p-5 md:p-6 hover:border-cyber-neonOrange/40 transition-colors">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                <h5 class="font-display font-bold text-xl uppercase tracking-wide">Automated Flood Barrier</h5>
+                <span class="font-mono text-[11px] uppercase tracking-widest text-cyber-neonOrange">Arduino // Monitoring Dashboard</span>
+              </div>
+              <p class="text-sm text-gray-300 font-light leading-relaxed">
+                Developed a web-based monitoring dashboard with Arduino integration and manual barrier controls.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -167,19 +314,15 @@
   <!-- Footer -->
   <footer class="relative z-10 border-t border-white/10 bg-cyber-darker pt-20 pb-10">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
         <div>
           <h2 class="font-display font-bold text-4xl md:text-6xl uppercase tracking-tighter mb-6">
             Initiate<br>
             <span class="text-cyber-neonRed">Comms</span>
           </h2>
-          <p class="text-gray-400 max-w-sm mb-8">
+          <p class="text-gray-400 max-w-sm">
             Ready to compile the next big idea. Open for collaborations and freelance opportunities.
           </p>
-          <a href="mailto:hello@sys.design" class="inline-flex items-center gap-4 text-xl font-display uppercase tracking-widest group">
-            hello@sys.design
-            <span class="w-8 h-[2px] bg-cyber-neonRed group-hover:w-16 transition-all duration-300"></span>
-          </a>
         </div>
         <div class="flex flex-col md:items-end justify-center gap-6 font-mono text-sm text-gray-500">
           <div class="flex gap-6 uppercase">
@@ -193,13 +336,43 @@
           </div>
         </div>
       </div>
-      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-mono text-gray-600">
-        <p>&copy; 2026 SYS.DESIGN // ALL RIGHTS RESERVED.</p>
-        <p>RENDERED IN SECTOR 4</p>
-      </div>
     </div>
   </footer>
 
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/cover-flow.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const target = document.getElementById('cebu-cover-flow');
+      if (!target || typeof window.mountCoverFlow !== 'function') return;
+
+      const CEBU_TOUR_PHOTOS = [
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/1.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/2.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/3.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/4.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/5.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/6.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/7.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/8.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/9.jpg" },
+        { title: "Cebu Tour", subtitle: "Cebu City", src: "assets/images/cebu-tour/10.jpg" },
+      ];
+
+      window.mountCoverFlow(target, {
+        items: CEBU_TOUR_PHOTOS,
+        defaultIndex: 0,
+        autoplay: true,
+        interval: 3.5,
+        loop: true,
+        showReflection: true,
+        showCaptions: false,
+        stageColor: "#050505",
+        pageColor: "#050505",
+        accent: "#00F3FF",
+        captionColor: "#FFFFFF",
+      });
+    });
+  </script>
 </body>
 </html>
